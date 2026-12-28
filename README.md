@@ -1,8 +1,8 @@
 # Machine Learning Coursework
 
-University coursework from my BSc in Data Science and Artificial Intelligence. The notebooks retain their original Spanish text and result figures.
+This is university coursework from my BSc in Data Science and Artificial Intelligence. The notebooks keep their original Spanish text and result figures.
 
-Resumen en español: prácticas de aprendizaje automático y neuronas artificiales, con documentación de métodos, resultados y disponibilidad de los materiales.
+En español, son prácticas de aprendizaje automático y neuronas artificiales, y explico los métodos, los resultados y qué materiales están disponibles.
 
 ## Projects
 
@@ -13,8 +13,8 @@ Resumen en español: prácticas de aprendizaje automático y neuronas artificial
 
 ## Material boundaries
 
-The wellbeing project's final report was written with a classmate and is not included; the code here is the analysis behind it. Course reports, datasets and teaching material are not published.
+A classmate and I wrote the final report for the wellbeing project, so I did not include it here. The code in this repo is the analysis behind that report. I did not publish the course reports, datasets or teaching material.
 
-No dataset is distributed: the wellbeing CSV came without a verifiable redistribution licence.
+I am not distributing any dataset because the wellbeing CSV came without a verifiable redistribution licence.
 
 See [VALIDATION.md](VALIDATION.md) for execution results.

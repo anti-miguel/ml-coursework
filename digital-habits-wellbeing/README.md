@@ -8,10 +8,10 @@ Predice el índice de felicidad (escala 1–10) a partir de hábitos digitales y
 
 ## Qué contiene
 
-- **Análisis exploratorio** (notebook): distribuciones, correlaciones, comparación por plataforma, género y edad, ANOVA y Random Forest inicial.
-- **Primera fase** (script): preparación de datos, figuras y Random Forest de 200 árboles con partición 80/20 y semilla 42.
-- **Versión final** (script): Random Forest frente a Gradient Boosting, variables categóricas con `ColumnTransformer` y `OneHotEncoder`, y `GridSearchCV` con 192 combinaciones, cinco particiones y métrica R².
-- **Figuras**: seis gráficos del análisis exploratorio.
+- El notebook del análisis exploratorio tiene las distribuciones, las correlaciones, la comparación por plataforma, género y edad, un ANOVA y un Random Forest inicial.
+- El script de la primera fase prepara los datos, genera las figuras y entrena un Random Forest de 200 árboles con partición 80/20 y semilla 42.
+- El script de la versión final compara Random Forest frente a Gradient Boosting, codifica las variables categóricas con `ColumnTransformer` y `OneHotEncoder`, y hace `GridSearchCV` con 192 combinaciones, cinco particiones y métrica R².
+- La carpeta de figuras tiene seis gráficos del análisis exploratorio.
 
 ## Resultados
 
@@ -21,10 +21,10 @@ Predice el índice de felicidad (escala 1–10) a partir de hábitos digitales y
 | Gradient Boosting básico | 0.929 | 0.637 |
 | Gradient Boosting optimizado | **0.903** | **0.656** |
 
-Mejor configuración: `learning_rate=0.01`, `max_depth=2`, `n_estimators=300`, `subsample=0.8`. El estrés (−0.737), el tiempo de pantalla (−0.705) y el sueño (+0.679) son las variables más asociadas con la felicidad.
+La mejor configuración usa `learning_rate=0.01`, `max_depth=2`, `n_estimators=300` y `subsample=0.8`. El estrés (−0.737), el tiempo de pantalla (−0.705) y el sueño (+0.679) son las variables más asociadas con la felicidad.
 
 ![Distribuciones de las variables numéricas](figures/01_distribuciones_numericas.png)
 
 ## Limitaciones
 
-Las correlaciones son de Pearson; con estas variables habría sido más adecuado Spearman. Las métricas corresponden a una única partición de prueba, sin intervalos de incertidumbre. Las asociaciones encontradas son dentro de la muestra, no relaciones causales.
+Las correlaciones son de Pearson, aunque con estas variables habría sido más adecuado Spearman. Las métricas corresponden a una única partición de prueba, sin intervalos de incertidumbre. Las asociaciones encontradas son dentro de la muestra, no relaciones causales.
